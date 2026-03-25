@@ -1,0 +1,26 @@
+{
+  "name": "maxpylang-studio",
+  "version": "0.1.0",
+  "description": "Generate Max for Live plugins from text descriptions",
+  "type": "module",
+  "bin": {
+    "maxpylang-studio": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["max", "msp", "ableton", "max-for-live", "audio", "plugin", "generator"],
+  "author": "chrishyoroklee",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "conf": "^13.1.0",
+    "ora": "^8.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
